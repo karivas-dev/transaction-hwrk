@@ -1,0 +1,30 @@
+{
+  "supported_currencies": ["USD", "EUR", "GBP", "MXN", "COP"],
+  "currency_symbols": {
+    "$": "USD",
+    "€": "EUR",
+    "£": "GBP"
+  },
+  "status_mapping": {
+    "completed": "SUCCESS",
+    "success": "SUCCESS",
+    "ok": "SUCCESS",
+    "failed": "FAILED",
+    "error": "FAILED",
+    "rejected": "FAILED",
+    "pending": "PENDING",
+    "processing": "PENDING"
+  },
+  "date_formats": [
+    "%Y-%m-%dT%H:%M:%S%z",
+    "%Y-%m-%dT%H:%M:%S",
+    "%Y-%m-%d %H:%M:%S",
+    "%d/%m/%Y %H:%M",
+    "%Y-%m-%d"
+  ],
+  "source_rules": [
+    {"name": "standard", "required_fields": ["id", "amount", "currency", "timestamp"]},
+    {"name": "provider_total", "required_fields": ["transaction_id", "total", "currency_code", "created_at"]},
+    {"name": "reference_symbol", "required_fields": ["ref", "amount", "date", "result"]}
+  ]
+}

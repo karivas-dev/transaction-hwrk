@@ -1,0 +1,8 @@
+[
+  {"id": "", "amount": "-5", "currency": "USD", "timestamp": "2025-03-10 14:22:00", "status": "completed"},
+  {"id": "bad-2", "amount": "not-money", "currency": "USD", "timestamp": "2025-03-10", "status": "processing"},
+  {"id": "bad-3", "amount": "20", "currency": "JPY", "timestamp": "2025-03-10", "status": "success"},
+  {"id": "bad-4", "amount": "20", "currency": "EUR", "timestamp": "yesterday", "status": "unknown"},
+  ["not", "an", "object"],
+  {"id": "ambiguous", "transaction_id": "different", "amount": "1", "currency": "USD", "timestamp": "2025-03-10", "status": "success"}
+]
