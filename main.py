@@ -6,4 +6,9 @@ from src.interface import TransactionApp
 
 
 if __name__ == "__main__":
-    TransactionApp(Path(__file__).with_name("rules.json")).run()
+    project_dir = Path(__file__).parent
+    TransactionApp(
+        project_dir / "rules.json",
+        project_dir / "config" / "agents.json",
+        project_dir / "data" / "transactions_mixed.json",
+    ).run()
